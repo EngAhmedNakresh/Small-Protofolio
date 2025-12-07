@@ -1,0 +1,33 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.parent{
+    background-color: antiquewhite;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.child{
+    width: 250px;
+    height: 250px;
+    background-color: burlywood;
+    text-align: center;
+    padding: 30px;
+
+    animation: animate 5s;
+}
+
+@keyframes animate {
+    0%{background-color: aqua;}
+    20%{background-color: rgb(30, 0, 255);}
+    40%{background-color: rgb(255, 153, 0);}
+    60%{background-color: rgb(60, 255, 0);}
+    80%{background-color: rgb(255, 0, 247);}
+    100%{background-color: rgb(255, 0, 34);}
+}
+@keyframes paragraph {
+    
+}
